@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status:*)",
+      "Bash(git log:*)",
+      "Bash(git diff:*)",
+      "Bash(git pull:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(git rev-parse:*)",
+      "Bash(git config:*)",
+      "Bash(python build.py:*)",
+      "Bash(python:*)",
+      "Bash(py build.py:*)",
+      "Bash(curl:*)",
+      "PowerShell(git status:*)",
+      "PowerShell(git log:*)",
+      "PowerShell(git diff:*)",
+      "PowerShell(git pull:*)",
+      "PowerShell(git add:*)",
+      "PowerShell(git commit:*)",
+      "PowerShell(git push:*)",
+      "PowerShell(python build.py:*)",
+      "PowerShell(python:*)",
+      "PowerShell(Invoke-WebRequest:*)",
+      "Read(//C/Users/nsell_x3c3zxa/milespointsandmore/**)",
+      "Write(//C/Users/nsell_x3c3zxa/milespointsandmore/**)",
+      "Edit(//C/Users/nsell_x3c3zxa/milespointsandmore/**)",
+      "WebSearch",
+      "WebFetch"
+    ],
+    "deny": [
+      "Bash(git push --force:*)",
+      "Bash(git reset --hard:*)",
+      "PowerShell(git push --force:*)",
+      "PowerShell(git reset --hard:*)"
+    ]
+  }
+}

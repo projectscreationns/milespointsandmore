@@ -1,19 +1,18 @@
 {
-  "updated": "2026-07-10",
+  "updated": "2026-12-15",
   "intro": "The deals actually worth your time from DansDeals and Doctor of Credit - sign-up bonuses you can hit with normal spend, easy bank bonuses, and whatever's hot right now. US and Australia. No fluff, no 'park $250k' nonsense.",
   "sections": [
     {
       "title": "🔥 The Hack Right Now",
       "items": [
         {
-          "name": "Paze: spend $10, get $10 back",
-          "detail": "$10 back, up to 10x = $100",
-          "meta": "Spend $10 per transaction · ends 10 September 2026",
-          "why": "Free money for using a checkout button you'd have clicked anyway. Ten separate $10 spends and that's $100 back as statement credit. Do it before it dies.",
-          "source": "DansDeals",
-          "image": "/assets/img/deals/paze.png",
-          "card_name": "Paze",
-          "banner_image": "/assets/img/deals/paze-1010.png"
+          "name": "Chase: $900 for opening a checking account",
+          "detail": "$900 · checking only",
+          "meta": "$10,000 in total direct deposits · apply by 27 January 2027",
+          "why": "Biggest easy-money offer on the board and it only wants your pay to land in the account. Not a balance you have to find - just deposits that were going somewhere anyway. Deadline is real, don't sit on it.",
+          "source": "Doctor of Credit",
+          "image": "/assets/img/deals/chase-logo.svg",
+          "card_name": "Chase Total Checking"
         }
       ]
     },
@@ -23,42 +22,29 @@
         {
           "name": "Chase Ink Business Cash",
           "detail": "$1,000 (100,000 pts) · $0 fee",
-          "meta": "$8k spend in 3 months · best offer ever",
-          "why": "No annual fee, biggest bonus this card's ever had, and a business card doesn't touch your 5/24. Easiest grand going.",
+          "meta": "$8,000 spend in 4 months",
+          "why": "Still the best thing going. No annual fee, and a business card doesn't eat a 5/24 slot - which matters more than ever now that Sapphire is one-and-done. Four months to hit $8k is gentle.",
           "source": "DansDeals + DoC",
           "image": "/assets/img/deals/chase.ico",
-          "card_name": "Ink Business Cash",
-          "card_colors": [
-            "#f7f8f8",
-            "#e3e8ec"
-          ],
-          "card_light": true
+          "card_name": "Ink Business Cash"
         },
         {
-          "name": "Chase Sapphire Preferred",
+          "name": "Chase Ink Business Preferred",
           "detail": "100,000 points · $95",
-          "meta": "$5k spend in 3 months · all-time high",
-          "why": "The travel-points card I tell everyone to start with, and it's at the top of its offer range right now.",
+          "meta": "$8,000 spend",
+          "why": "Same spend as the Ink Cash but the points transfer to airlines and hotels, so they're worth a lot more than a cent each. $95 is nothing if you actually use the transfer partners.",
           "source": "Doctor of Credit",
           "image": "/assets/img/deals/chase.ico",
-          "card_name": "Sapphire Preferred",
-          "card_colors": [
-            "#14508f",
-            "#0b2f5e"
-          ]
+          "card_name": "Ink Business Preferred"
         },
         {
-          "name": "Chase IHG Rewards Premier",
-          "detail": "185,000 points · $99",
-          "meta": "$6k spend in 3 months · increased",
-          "why": "Elevated bonus plus a free anniversary night every year that pays the fee back on its own.",
+          "name": "Capital One Venture Rewards",
+          "detail": "75,000 miles + $300 travel credit · $95",
+          "meta": "$4,000 spend in 3 months",
+          "why": "Lowest spend requirement on this list by a mile. The $300 credit covers the fee three times over if you book one trip through their portal, and Cap One doesn't care about 5/24.",
           "source": "Doctor of Credit",
-          "image": "/assets/img/deals/ihg.png",
-          "card_name": "IHG Rewards Premier",
-          "card_colors": [
-            "#23253a",
-            "#101120"
-          ]
+          "image": "/assets/img/deals/chase.ico",
+          "card_name": "Capital One Venture"
         }
       ]
     },
@@ -67,16 +53,21 @@
       "items": [
         {
           "name": "Qantas Amex Ultimate",
-          "detail": "50,000 Qantas Points + $450 travel credit",
-          "meta": "$5k spend in 3 months · apply by 28 July · $450 fee",
-          "why": "First-timers (no Qantas card in 24 months) get another 10k on top. The $450 travel credit basically cancels the fee, so the points are close to free.",
+          "detail": "75,000 Qantas Points + 50 Status Credits",
+          "meta": "$5,000 spend in 3 months · apply by 6 April 2027 · $450 fee",
+          "why": "The $450 travel credit cancels the fee, so the points are close to free. The 50 status credits are the quiet part - that's a decent shove toward Silver if you're close.",
           "source": "Point Hacks",
           "image": "/assets/img/deals/qantas.png",
-          "card_name": "Qantas Amex Ultimate",
-          "card_colors": [
-            "#1b1c20",
-            "#000000"
-          ]
+          "card_name": "Qantas Amex Ultimate"
+        },
+        {
+          "name": "Qantas Amex Discovery",
+          "detail": "No annual fee · earns points forever",
+          "meta": "0.75 pts per $1 general spend · 1.75 pts on Qantas",
+          "why": "Not a bonus play - a keeper. The only no-fee card here that still earns Qantas Points, with no cap. Park it in the drawer after you've burned the Amex bonuses you only get once.",
+          "source": "Point Hacks",
+          "image": "/assets/img/deals/amex.ico",
+          "card_name": "Qantas Amex Discovery"
         }
       ]
     },
@@ -84,22 +75,22 @@
       "title": "🏦 Easy Bank Bonuses",
       "items": [
         {
-          "name": "Chase Total Checking",
-          "detail": "$300",
-          "meta": "One direct deposit, no minimum · anyone online",
-          "why": "About as easy as free money gets - open it, set one direct deposit, wait. No huge balance needed.",
+          "name": "Wells Fargo Everyday Checking",
+          "detail": "$500",
+          "meta": "$1,000 direct deposit",
+          "why": "One grand of direct deposit for five hundred bucks. Best ratio on the board - nothing to park, nothing to babysit.",
           "source": "Doctor of Credit",
-          "image": "/assets/img/deals/chase-logo.svg",
-          "card_name": "Chase Total Checking"
+          "image": "/assets/img/deals/wellsfargo.png",
+          "card_name": "Wells Fargo Checking"
         },
         {
-          "name": "SoFi",
-          "detail": "$300",
-          "meta": "$3,000 direct deposit",
-          "why": "Straightforward $300 for routing a direct deposit through it for a bit. Stack a shopping portal and it's even more.",
+          "name": "U.S. Bank Smartly Checking",
+          "detail": "$450",
+          "meta": "$2,000-$8,000 direct deposit",
+          "why": "Second easiest after Wells. Route a couple of pay cycles through it, take the money, move on.",
           "source": "Doctor of Credit",
-          "image": "/assets/img/deals/sofi-logo.svg",
-          "card_name": "SoFi Checking"
+          "image": "/assets/img/deals/usbank.svg",
+          "card_name": "US Bank Checking"
         }
       ]
     }
